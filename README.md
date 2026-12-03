@@ -77,12 +77,6 @@ The `superstore` table contains transactional retail data with the following key
 3. Ensure the `superstore` data is loaded after the table is created (e.g., via `COPY` or import tool) before running the analysis queries.
 4. Execute individual `SELECT` blocks to view specific insights.
 
-## 📈 Potential Next Steps
-
-- Add time-series analysis (monthly/quarterly sales trends).
-- Build a dashboard (Power BI / Tableau) on top of these queries.
-- Segment customers using RFM analysis.
-- Investigate the root causes of loss-making products (returns, heavy discounts, shipping costs).
 
 ---
 
